@@ -1,5 +1,4 @@
 ## Hi there
-<img width="200" alt="image of anime girl" src="https://avatars.githubusercontent.com/u/26869547?v=4" />
 
 - 🔭 I’m currently working on ...
 ```
